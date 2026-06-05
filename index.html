@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🎓 Student Management System</h1>
+
+        <div class="dashboard">
+
+    <div class="card">
+        <h2 id="totalStudents">0</h2>
+        <p>Total Students</p>
+    </div>
+
+    <div class="card">
+        <h2 id="avgCgpa">0</h2>
+        <p>Average CGPA</p>
+    </div>
+
+    <div class="card">
+        <h2 id="topper">-</h2>
+        <p>Top Performer</p>
+    </div>
+
+</div>
+        <div class="form-section">
+
+    <input type="text" id="name" placeholder="Student Name">
+
+    <input type="text" id="regno" placeholder="Register Number">
+
+    <input type="text" id="dept" placeholder="Department">
+
+    <input type="number" id="cgpa" placeholder="CGPA">
+
+    <button onclick="addStudent()">
+        Add Student
+    </button>
+
+    <button onclick="exportCSV()">
+        Export CSV
+    </button>
+
+</div>
+        <input
+            type="text"
+            id="search"
+            placeholder="Search Student..."
+            onkeyup="searchStudent()"
+        >
+<select id="deptFilter" onchange="filterDepartment()">
+
+<option value="all">
+All Departments
+</option>
+
+<option value="CSE">CSE</option>
+
+<option value="IT">IT</option>
+
+<option value="ECE">ECE</option>
+
+<option value="MECH">MECH</option>
+
+</select>
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Photo</th>
+                    <th>Name</th>
+                    <th>Reg No</th>
+                    <th>Department</th>
+                    <th>Attendance</th>
+                    <th>CGPA</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
